@@ -3,7 +3,7 @@
     "symbol": "ABTC",
     "price": 4.13,
     "change": 8.4,
-    "volume": 791095,
+    "volume": 896224,
     "currency": "USD",
     "open": 3.86,
     "high": 4.25,
@@ -12,5 +12,5 @@
     "fiftyTwoWeekHigh": 62.1,
     "fiftyTwoWeekLow": 3.3
   },
-  "lastUpdated": "2026-11-30T17:00:28.290Z"
+  "lastUpdated": "2026-11-30T18:00:28.288Z"
 }
