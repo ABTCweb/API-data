@@ -1,6 +1,24 @@
 {
   "filings": [
     {
+      "date": "DEC 1, 2026",
+      "filing": "8-K",
+      "title": "Current report pursuant to Section 13 or 15(d)",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLS"
+      ],
+      "formatUrls": {
+        "HTML": "https://cdn.kscope.io/6567bcf017a399ef7ae5a69c50af9333.html",
+        "PDF": "https://cdn.kscope.io/6567bcf017a399ef7ae5a69c50af9333.pdf",
+        "XLS": "https://cdn.kscope.io/6567bcf017a399ef7ae5a69c50af9333.xlsx"
+      },
+      "url": "https://cdn.kscope.io/6567bcf017a399ef7ae5a69c50af9333.html",
+      "filingDate": 1796128216,
+      "formType": "8-K"
+    },
+    {
       "date": "NOV 23, 2026",
       "filing": "8-K",
       "title": "Current report pursuant to Section 13 or 15(d)",
@@ -1781,24 +1799,6 @@
       "url": "https://cdn.kscope.io/719a315dffa1512baa9e18477a067c8d.html",
       "filingDate": 1751338434,
       "formType": "S-4/A"
-    },
-    {
-      "date": "JUN 23, 2025",
-      "filing": "UPLOAD",
-      "title": "SEC-generated letter",
-      "formats": [
-        "HTML",
-        "PDF",
-        "XLS"
-      ],
-      "formatUrls": {
-        "HTML": "https://cdn.kscope.io/82492b1b0f108065b440ce70737cc995.html",
-        "PDF": "https://cdn.kscope.io/82492b1b0f108065b440ce70737cc995.pdf",
-        "XLS": "https://cdn.kscope.io/82492b1b0f108065b440ce70737cc995.xlsx"
-      },
-      "url": "https://cdn.kscope.io/82492b1b0f108065b440ce70737cc995.html",
-      "filingDate": 1750692966,
-      "formType": "UPLOAD"
     }
   ],
   "filterTypes": [
@@ -1828,6 +1828,6 @@
     "S-4/A",
     "8-K/A"
   ],
-  "lastUpdated": "2026-12-01T05:00:26.387Z",
+  "lastUpdated": "2026-12-02T05:00:26.435Z",
   "totalFilings": 100
 }
