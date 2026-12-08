@@ -1,6 +1,78 @@
 {
   "filings": [
     {
+      "date": "DEC 8, 2026",
+      "filing": "SCHEDULE 13D",
+      "title": "General statement of acquisition of beneficial ownership",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLS"
+      ],
+      "formatUrls": {
+        "HTML": "https://cdn.kscope.io/6f3e53a3731133177752df7e4f860695.html",
+        "PDF": "https://cdn.kscope.io/6f3e53a3731133177752df7e4f860695.pdf",
+        "XLS": "https://cdn.kscope.io/6f3e53a3731133177752df7e4f860695.xlsx"
+      },
+      "url": "https://cdn.kscope.io/6f3e53a3731133177752df7e4f860695.html",
+      "filingDate": 1796699020,
+      "formType": "SCHEDULE 13D"
+    },
+    {
+      "date": "DEC 8, 2026",
+      "filing": "4",
+      "title": "Statement of changes in beneficial ownership of securities",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLS"
+      ],
+      "formatUrls": {
+        "HTML": "https://cdn.kscope.io/be0f780e14e4138131a781ac855269c3.html",
+        "PDF": "https://cdn.kscope.io/be0f780e14e4138131a781ac855269c3.pdf",
+        "XLS": "https://cdn.kscope.io/be0f780e14e4138131a781ac855269c3.xlsx"
+      },
+      "url": "https://cdn.kscope.io/be0f780e14e4138131a781ac855269c3.html",
+      "filingDate": 1796698803,
+      "formType": "4"
+    },
+    {
+      "date": "DEC 4, 2026",
+      "filing": "4",
+      "title": "Statement of changes in beneficial ownership of securities",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLS"
+      ],
+      "formatUrls": {
+        "HTML": "https://cdn.kscope.io/b5073c6ae09d198282271c7cce96928d.html",
+        "PDF": "https://cdn.kscope.io/b5073c6ae09d198282271c7cce96928d.pdf",
+        "XLS": "https://cdn.kscope.io/b5073c6ae09d198282271c7cce96928d.xlsx"
+      },
+      "url": "https://cdn.kscope.io/b5073c6ae09d198282271c7cce96928d.html",
+      "filingDate": 1796344072,
+      "formType": "4"
+    },
+    {
+      "date": "DEC 3, 2026",
+      "filing": "4",
+      "title": "Statement of changes in beneficial ownership of securities",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLS"
+      ],
+      "formatUrls": {
+        "HTML": "https://cdn.kscope.io/095d434b0829b5850d79d0d79edd73bf.html",
+        "PDF": "https://cdn.kscope.io/095d434b0829b5850d79d0d79edd73bf.pdf",
+        "XLS": "https://cdn.kscope.io/095d434b0829b5850d79d0d79edd73bf.xlsx"
+      },
+      "url": "https://cdn.kscope.io/095d434b0829b5850d79d0d79edd73bf.html",
+      "filingDate": 1796301004,
+      "formType": "4"
+    },
+    {
       "date": "DEC 1, 2026",
       "filing": "8-K",
       "title": "Current report pursuant to Section 13 or 15(d)",
@@ -1727,86 +1799,15 @@
       "url": "https://cdn.kscope.io/31e872ec25d5e153bfed0437afefd5f0.html",
       "filingDate": 1751504577,
       "formType": "425"
-    },
-    {
-      "date": "JUL 3, 2025",
-      "filing": "8-K/A",
-      "title": "[Amend]Current report pursuant to Section 13 or 15(d)",
-      "formats": [
-        "HTML",
-        "PDF",
-        "XLS"
-      ],
-      "formatUrls": {
-        "HTML": "https://cdn.kscope.io/063b27198c7fd7184716fe39a8110ad5.html",
-        "PDF": "https://cdn.kscope.io/063b27198c7fd7184716fe39a8110ad5.pdf",
-        "XLS": "https://cdn.kscope.io/063b27198c7fd7184716fe39a8110ad5.xlsx"
-      },
-      "url": "https://cdn.kscope.io/063b27198c7fd7184716fe39a8110ad5.html",
-      "filingDate": 1751504457,
-      "formType": "8-K/A"
-    },
-    {
-      "date": "JUL 1, 2025",
-      "filing": "425",
-      "title": "Prospectuses and communications, business combinations",
-      "formats": [
-        "HTML",
-        "PDF",
-        "XLS"
-      ],
-      "formatUrls": {
-        "HTML": "https://cdn.kscope.io/4f05688dc8ea2b707c2f7ad107e5010a.html",
-        "PDF": "https://cdn.kscope.io/4f05688dc8ea2b707c2f7ad107e5010a.pdf",
-        "XLS": "https://cdn.kscope.io/4f05688dc8ea2b707c2f7ad107e5010a.xlsx"
-      },
-      "url": "https://cdn.kscope.io/4f05688dc8ea2b707c2f7ad107e5010a.html",
-      "filingDate": 1751407203,
-      "formType": "425"
-    },
-    {
-      "date": "JUL 1, 2025",
-      "filing": "CORRESP",
-      "title": "Correspondence",
-      "formats": [
-        "HTML",
-        "PDF",
-        "XLS"
-      ],
-      "formatUrls": {
-        "HTML": "https://cdn.kscope.io/55b5d17e7bd7b105c60bd9044a9a6b05.html",
-        "PDF": "https://cdn.kscope.io/55b5d17e7bd7b105c60bd9044a9a6b05.pdf",
-        "XLS": "https://cdn.kscope.io/55b5d17e7bd7b105c60bd9044a9a6b05.xlsx"
-      },
-      "url": "https://cdn.kscope.io/55b5d17e7bd7b105c60bd9044a9a6b05.html",
-      "filingDate": 1751338630,
-      "formType": "CORRESP"
-    },
-    {
-      "date": "JUL 1, 2025",
-      "filing": "S-4/A",
-      "title": "[Amend] Registration of securities, business combinations",
-      "formats": [
-        "HTML",
-        "PDF",
-        "XLS"
-      ],
-      "formatUrls": {
-        "HTML": "https://cdn.kscope.io/719a315dffa1512baa9e18477a067c8d.html",
-        "PDF": "https://cdn.kscope.io/719a315dffa1512baa9e18477a067c8d.pdf",
-        "XLS": "https://cdn.kscope.io/719a315dffa1512baa9e18477a067c8d.xlsx"
-      },
-      "url": "https://cdn.kscope.io/719a315dffa1512baa9e18477a067c8d.html",
-      "filingDate": 1751338434,
-      "formType": "S-4/A"
     }
   ],
   "filterTypes": [
+    "SCHEDULE 13D",
+    "4",
     "8-K",
     "10-Q",
     "SCHEDULE 13G",
     "3",
-    "4",
     "ARS",
     "DEFA14A",
     "DEF 14A",
@@ -1815,7 +1816,6 @@
     "S-8",
     "SCHEDULE 13D/A",
     "144",
-    "SCHEDULE 13D",
     "EFFECT",
     "424B5",
     "CORRESP",
@@ -1825,9 +1825,8 @@
     "424B3",
     "SCHEDULE 13G/A",
     "S-3",
-    "S-4/A",
-    "8-K/A"
+    "S-4/A"
   ],
-  "lastUpdated": "2026-12-02T05:00:26.435Z",
+  "lastUpdated": "2026-12-08T05:00:26.365Z",
   "totalFilings": 100
 }
