@@ -1,16 +1,16 @@
 {
   "nasdaq": {
     "symbol": "ABTC",
-    "price": 4.23,
-    "change": -2.31,
-    "volume": 697154,
+    "price": 4.18,
+    "change": 0,
+    "volume": 747640,
     "currency": "USD",
     "open": 4.29,
     "high": 4.43,
-    "low": 4.2,
-    "previousClose": 4.33,
+    "low": 4.17,
+    "previousClose": 4.18,
     "fiftyTwoWeekHigh": 31.5,
     "fiftyTwoWeekLow": 3.3
   },
-  "lastUpdated": "2026-12-14T21:00:50.394Z"
+  "lastUpdated": "2026-12-14T22:00:50.701Z"
 }
